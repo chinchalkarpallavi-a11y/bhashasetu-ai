@@ -1,0 +1,19 @@
+# Project: BhashaSetu (Rural Healthcare AI)
+
+## 1. Problem Statement
+Rural patients often struggle to communicate symptoms to doctors who speak different regional languages. This causes misdiagnosis and delay in treatment.
+
+## 2. User Stories
+* **As a Patient:** I want to speak my symptoms in my native language (e.g., Marathi) and have them translated instantly for the doctor.
+* **As a Doctor:** I want to receive a text summary of the patient's symptoms in English/Hindi and respond via voice.
+* **As a Healthcare Worker:** I want a digital record of the consultation for future reference.
+
+## 3. Functional Requirements
+* **FR1: Voice Capture:** Must record high-quality audio from the mobile app.
+* **FR2: Multi-Language STT:** Support for at least 5 Indian languages using AI4Bharat's Bhashini or AWS Transcribe.
+* **FR3: LLM Processing:** Use Amazon Bedrock (Claude 3/Llama 3) to summarize medical symptoms.
+* **FR4: Real-time TTS:** Convert the translated response back into the user's native tongue.
+
+## 4. Non-Functional Requirements
+* **Latency:** Translation should happen in under 3 seconds.
+* **Privacy:** All medical data must be encrypted (HIPAA compliance standards).

@@ -1,0 +1,22 @@
+# Design Document: BhashaSetu
+
+## 1. System Architecture
+The application follows a serverless architecture optimized for low-bandwidth rural areas.
+
+## 2. Tech Stack
+* **Frontend:** React Native (Mobile) / Flutter.
+* **AI Orchestration:** Amazon Bedrock (Foundation Models).
+* **Indian Language API:** AI4Bharat / Bhashini APIs.
+* **Storage:** Amazon S3 (for audio logs) and DynamoDB (for consultation history).
+* **Backend:** AWS Lambda (Python-based).
+
+## 3. Data Flow
+1. **Audio Input:** User records voice on the mobile interface.
+2. **Speech-to-Text:** Audio is processed through Bhashini/AWS Transcribe into Indian language text.
+3. **Translation & Summarization:** Amazon Bedrock translates text to English and extracts key medical keywords (e.g., "Fever," "3 days").
+4. **Text-to-Speech:** Response is generated in the patient's language.
+5. **Display:** Doctor views the summarized dashboard on their screen.
+
+## 4. API Endpoints
+* `POST /process-audio`: Receives raw audio and returns translated text + audio link.
+* `GET /consultation-history`: Retrieves past records for a specific Patient ID.

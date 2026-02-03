@@ -1,0 +1,7 @@
+# Implementation Tasks
+
+- [ ] **Phase 1:** Set up AWS Environment and enable Amazon Bedrock model access.
+- [ ] **Phase 2:** Integrate AI4Bharat/Bhashini APIs for Indian language Speech-to-Text.
+- [ ] **Phase 3:** Develop the Python Lambda function to prompt Amazon Bedrock for medical summarization.
+- [ ] **Phase 4:** Build the Mobile UI for voice recording and playback.
+- [ ] **Phase 5:** Final testing for latency and translation accuracy.
